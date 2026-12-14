@@ -1,0 +1,11 @@
+{
+  "client": "CloudGen",
+  "delivery_week": 20,
+  "iso_week": "2026-W51",
+  "publication_date": "2026-12-14",
+  "expiry_date": "2027-01-13",
+  "expiry_days": 30,
+  "archive": "cloudgen-week-20-technical-deliverables-20261214.zip",
+  "encryption": "WinZip AES-256",
+  "password_delivery": "offline"
+}
